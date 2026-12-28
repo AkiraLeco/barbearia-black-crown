@@ -1,15 +1,8 @@
 {
-  "name": "black-crown-barbershop",
-  "version": "1.0.0",
-  "description": "Site premium de barbearia com agendamento",
-  "main": "server.js",
-  "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js"
-  },
-  "dependencies": {
-    "express": "^4.21.2",
-    "express-rate-limit": "^8.7.6",
-    "helmet": "^9.0.0"
-  }
+  "name": "barbearia-black-crown",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Site de barbearia em que o cliente escolhe o corte pelo número do pente. Estático, sem dependências.",
+  "scripts": { "dev": "npx --yes serve public", "test": "node --test" }
 }

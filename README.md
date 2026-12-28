@@ -1,55 +1,24 @@
-# Black Crown Barbershop
+# Black Crown
 
-Site premium para uma barbearia fictícia, feito com Node.js e Express. Visual moderno em preto e dourado, responsivo para PC e celular, com agendamento online que grava os pedidos em arquivo.
+Site de barbearia em que o cliente escolhe o corte pelo número do pente. **Barbearia fictícia**, feita como demonstração.
 
-> Todos os dados (nomes, preços, telefones, endereço) são fictícios. As imagens vêm do [Unsplash](https://unsplash.com).
-
-## Funcionalidades
-
-- Hero em tela cheia, sobre a barbearia com contadores animados
-- Serviços e preços, planos mensais (Clube), equipe e galeria com lightbox
-- Carrossel de depoimentos
-- Formulário de agendamento com validação no navegador e no servidor
-- Bloqueio de horário duplicado para o mesmo barbeiro
-- Menu hambúrguer no celular, animações ao rolar e suporte a `prefers-reduced-motion`
-
-## Tecnologias
-
-- Node.js + Express
-- HTML, CSS e JavaScript puros (sem frameworks no front-end)
+O desenho muda com a escolha, o preço e o tempo aparecem na hora, e o pedido de horário sai escrito para o WhatsApp. Não há servidor, login nem banco de dados: a barbearia confirma o horário na conversa.
 
 ## Como rodar
 
-Requer Node.js 18 ou superior.
-
 ```bash
-npm install
-npm start
+npm run dev   # abre a pasta public em um endereço local
+npm test      # confere preços, horários e mensagem
 ```
 
-Abra http://localhost:3000. Para recarregar o servidor ao editar o código, use `npm run dev`. A porta pode ser alterada com a variável `PORT`.
+## O que mudar em cada lugar
 
-## Estrutura
+| Quero mudar | Arquivo |
+| --- | --- |
+| Preços, tempos, barbeiros, horário de funcionamento e WhatsApp | `public/js/dados.js` |
+| Textos e rodapé | `public/index.html` |
+| Cores e fontes | começo de `public/css/site.css` |
 
-```
-server.js          # servidor Express e API de agendamentos
-public/            # site (index.html, css/, js/)
-data/              # agendamentos.json é criado aqui (ignorado pelo git)
-```
+Com o número do WhatsApp vazio, o site fica em modo demonstração: copia a mensagem, mas não envia.
 
-## API
-
-`POST /api/agendamentos`
-
-```json
-{
-  "nome": "João Silva",
-  "tel": "11999990000",
-  "servico": "Barba Premium",
-  "barbeiro": "Diego Santos",
-  "data": "2030-01-10",
-  "hora": "10:00"
-}
-```
-
-Respostas: `201` criado, `400` dados inválidos, `409` horário já ocupado.
+A versão antiga, com servidor Express e agendamento gravado em arquivo, continua no histórico do Git.

@@ -1,230 +1,94 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Black Crown Barbershop | Barbearia Premium</title>
-  <meta name="description" content="Black Crown Barbershop: cortes clássicos, barba e experiência premium. Agende seu horário.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Black Crown: barbearia em Santo André, escolha o corte pelo número</title>
+  <meta name="description" content="Escolha o pente do lado e o corte de cima, veja o preço e o tempo e peça o horário. Demonstração com barbearia fictícia.">
+  <meta name="theme-color" content="#8fd3e6">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Black Crown: qual número você passa?">
+  <meta property="og:description" content="Escolha o corte pelo número do pente e veja o preço na hora. Barbearia fictícia, feita como demonstração.">
+  <link rel="icon" href="img/icone.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/alfa-slab-one.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-
-<header class="header" id="header">
-  <div class="container nav">
-    <a href="#inicio" class="logo">BLACK<span>CROWN</span></a>
-    <nav id="menu" class="menu" aria-label="Principal">
-      <a href="#sobre">Sobre</a>
-      <a href="#servicos">Serviços</a>
-      <a href="#planos">Clube</a>
-      <a href="#equipe">Equipe</a>
-      <a href="#galeria">Galeria</a>
-      <a href="#contato">Contato</a>
-      <a href="#agendar" class="btn btn-sm menu-cta">Agendar</a>
-    </nav>
-    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
-  </div>
-</header>
-
-<main>
-<section class="hero" id="inicio">
-  <div class="hero-content container">
-    <p class="eyebrow">Desde 2012 · São Paulo</p>
-    <h1>A arte do corte,<br><em>a experiência da realeza.</em></h1>
-    <p class="lead">Barbearia premium onde tradição e estilo se encontram. Cortes de precisão, barba impecável e um ambiente feito para você.</p>
-    <div class="hero-actions">
-      <a href="#agendar" class="btn">Agendar horário</a>
-      <a href="#servicos" class="btn btn-outline">Ver serviços</a>
-    </div>
-  </div>
-  <a href="#sobre" class="scroll-hint" aria-label="Rolar para baixo"></a>
-</section>
-
-<section class="section" id="sobre">
-  <div class="container about">
-    <div class="about-img reveal">
-      <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=900&q=80" alt="Barbeiro trabalhando" loading="lazy">
-      <div class="about-badge">Premiada<br>Melhor barbearia 2024</div>
-    </div>
-    <div class="reveal">
-      <p class="eyebrow">Nossa história</p>
-      <h2>Tradição que se sente na lâmina</h2>
-      <p>Fundada em 2012, a Black Crown nasceu da paixão por resgatar o ritual da barbearia clássica com a sensibilidade moderna. Cada atendimento é pensado em detalhes: toalha quente, produtos premium e um bom uísque ou café enquanto você relaxa.</p>
-      <p>Nossa equipe é formada por barbeiros treinados em técnicas internacionais, sempre atentos às novas tendências.</p>
-      <div class="stats">
-        <div><strong data-count="12">0</strong><span>Anos de história</span></div>
-        <div><strong data-count="15000" data-plus>0</strong><span>Clientes atendidos</span></div>
-        <div><strong data-count="8">0</strong><span>Barbeiros</span></div>
+  <p class="aviso">Demonstração com barbearia fictícia</p>
+  <main>
+    <section class="abertura" id="inicio">
+      <header class="topo"><a class="marca" href="#inicio">Black Crown</a><a href="#precos">Preços</a></header>
+      <h1>Qual número você&nbsp;passa?</h1>
+      <div class="cena" id="cena" role="img" aria-label="Cabeça vista de trás, com o corte escolhido">
+        <svg viewBox="0 0 400 400" aria-hidden="true">
+          <defs>
+            <linearGradient id="sobe" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff" class="g0"/><stop offset=".34" stop-color="#fff" class="g1"/><stop offset=".72" stop-color="#fff" class="g2"/></linearGradient>
+            <mask id="fio" maskUnits="userSpaceOnUse" x="60" y="20" width="280" height="290"><rect x="60" y="36" width="280" height="266" fill="url(#sobe)"/></mask>
+            <clipPath id="capa"><path d="M20 400C24 344 78 326 138 314c20 14 104 14 124 0 60 12 114 30 118 86z"/></clipPath>
+          </defs>
+          <path class="pele" d="M150 230h100v70c0 26-22 40-50 40s-50-14-50-40z"/>
+          <path class="sombra" d="M150 268c14 22 86 22 100 0v24c-20 16-80 16-100 0z"/>
+          <g clip-path="url(#capa)"><rect class="capa" y="300" width="400" height="100"/><path class="listra" d="M-10 400 60 300h34L24 400zM76 400l70-100h34L110 400zM162 400l70-100h34L196 400zM248 400l70-100h34L282 400zM334 400l70-100h34L368 400z"/></g>
+          <path class="gola" d="M138 314c20 14 104 14 124 0l4 12c-24 17-108 17-132 0z"/>
+          <path class="pele" d="M108 168c-16-8-27 2-24 21 3 20 14 35 28 34zM292 168c16-8 27 2 24 21-3 20-14 35-28 34z"/>
+          <path class="pele" d="M200 62c58 0 95 38 95 94 0 34-6 62-18 84-10 20-26 32-40 36-22 6-52 6-74 0-14-4-30-16-40-36-12-22-18-50-18-84 0-56 37-94 95-94z"/>
+          <g class="topete"><path class="cabelo" d="M104 150c-6-44 6-92 34-112 14 6 20-10 38-14 14 8 26-6 44-2 12 8 30 2 40 16 28 18 42 66 36 112-30-28-162-28-192 0z"/></g>
+          <g mask="url(#fio)"><path class="cabelo lado" d="M200 62c58 0 95 38 95 94 0 34-6 62-18 84-8 14-14 22-24 28-8-10-18-12-26-6-14 8-40 8-54 0-8-6-18-4-26 6-10-6-16-14-24-28-12-22-18-50-18-84 0-56 37-94 95-94z"/></g>
+          <path class="redemoinho" d="M196 112c10-8 24 0 20 13-5 15-30 15-36-2-7-22 18-41 41-31 29 13 26 53-5 61-34 9-64-20-56-55M158 78c-12 10-20 26-22 44M244 80c12 10 20 26 22 42M170 168c18 10 44 10 62 0"/>
+        </svg>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="section dark" id="servicos">
-  <div class="container">
-    <div class="section-head reveal">
-      <p class="eyebrow">Serviços</p>
-      <h2>Cuidado em cada detalhe</h2>
-    </div>
-    <div class="grid services">
-      <article class="card reveal"><h3>Corte Clássico</h3><p>Tesoura e máquina, finalização com navalha.</p><span class="price">R$ 70</span></article>
-      <article class="card reveal"><h3>Degradê</h3><p>Fade de precisão com acabamento perfeito.</p><span class="price">R$ 80</span></article>
-      <article class="card reveal"><h3>Barba Premium</h3><p>Toalha quente, óleo e modelagem na navalha.</p><span class="price">R$ 60</span></article>
-      <article class="card reveal"><h3>Combo Corte + Barba</h3><p>O ritual completo com desconto especial.</p><span class="price">R$ 120</span></article>
-      <article class="card reveal"><h3>Sobrancelha</h3><p>Design na navalha ou pinça.</p><span class="price">R$ 25</span></article>
-      <article class="card reveal"><h3>Pigmentação</h3><p>Disfarce falhas na barba ou cabelo.</p><span class="price">R$ 90</span></article>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="planos">
-  <div class="container">
-    <div class="section-head reveal">
-      <p class="eyebrow">Clube Black Crown</p>
-      <h2>Planos mensais</h2>
-    </div>
-    <div class="grid plans">
-      <article class="plan reveal">
-        <h3>Essencial</h3>
-        <p class="plan-price">R$ 129<small>/mês</small></p>
-        <ul><li>2 cortes por mês</li><li>10% off em produtos</li><li>Bebida cortesia</li></ul>
-        <a href="#agendar" class="btn btn-outline">Assinar</a>
-      </article>
-      <article class="plan featured reveal">
-        <span class="tag">Mais popular</span>
-        <h3>Premium</h3>
-        <p class="plan-price">R$ 219<small>/mês</small></p>
-        <ul><li>4 cortes + 2 barbas</li><li>20% off em produtos</li><li>Prioridade na agenda</li><li>Bebida cortesia</li></ul>
-        <a href="#agendar" class="btn">Assinar</a>
-      </article>
-      <article class="plan reveal">
-        <h3>VIP</h3>
-        <p class="plan-price">R$ 349<small>/mês</small></p>
-        <ul><li>Cortes e barbas ilimitados</li><li>30% off em produtos</li><li>Atendimento domiciliar 1x/mês</li><li>Kit de boas-vindas</li></ul>
-        <a href="#agendar" class="btn btn-outline">Assinar</a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="section dark" id="equipe">
-  <div class="container">
-    <div class="section-head reveal">
-      <p class="eyebrow">Equipe</p>
-      <h2>Mestres da navalha</h2>
-    </div>
-    <div class="grid team">
-      <article class="member reveal"><img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?auto=format&fit=crop&w=600&q=80" alt="Rafael Moreira" loading="lazy"><h3>Rafael Moreira</h3><p>Fundador · Cortes clássicos</p></article>
-      <article class="member reveal"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80" alt="Diego Santos" loading="lazy"><h3>Diego Santos</h3><p>Especialista em degradê</p></article>
-      <article class="member reveal"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" alt="Bruno Almeida" loading="lazy"><h3>Bruno Almeida</h3><p>Barba & navalha</p></article>
-      <article class="member reveal"><img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=80" alt="Lucas Ferreira" loading="lazy"><h3>Lucas Ferreira</h3><p>Pigmentação & design</p></article>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="galeria">
-  <div class="container">
-    <div class="section-head reveal">
-      <p class="eyebrow">Galeria</p>
-      <h2>Nosso trabalho</h2>
-    </div>
-    <div class="gallery">
-      <a href="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1400&q=80" class="reveal"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=70" alt="Corte masculino" loading="lazy"></a>
-      <a href="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1400&q=80" class="reveal"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=600&q=70" alt="Barba na navalha" loading="lazy"></a>
-      <a href="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=1400&q=80" class="reveal"><img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=600&q=70" alt="Degradê" loading="lazy"></a>
-      <a href="https://images.unsplash.com/photo-1532710093739-9470acff878f?auto=format&fit=crop&w=1400&q=80" class="reveal"><img src="https://images.unsplash.com/photo-1532710093739-9470acff878f?auto=format&fit=crop&w=600&q=70" alt="Ambiente da barbearia" loading="lazy"></a>
-      <a href="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=1400&q=80" class="reveal"><img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=600&q=70" alt="Ferramentas de barbeiro" loading="lazy"></a>
-      <a href="https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=1400&q=80" class="reveal"><img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=600&q=70" alt="Cadeira de barbeiro" loading="lazy"></a>
-    </div>
-  </div>
-</section>
-
-<section class="section dark" id="depoimentos">
-  <div class="container">
-    <div class="section-head reveal">
-      <p class="eyebrow">Depoimentos</p>
-      <h2>Quem passou, aprovou</h2>
-    </div>
-    <div class="carousel reveal" id="carousel">
-      <div class="slide active"><p>“Melhor barbearia que já frequentei. Atendimento impecável e o ambiente é incrível.”</p><strong>Marcelo T.</strong><span class="stars">★★★★★</span></div>
-      <div class="slide"><p>“O degradê do Diego é de outro nível. Virei assinante do plano Premium.”</p><strong>André L.</strong><span class="stars">★★★★★</span></div>
-      <div class="slide"><p>“A barba com toalha quente é um verdadeiro ritual. Saio renovado toda vez.”</p><strong>Felipe R.</strong><span class="stars">★★★★★</span></div>
-      <div class="dots" id="dots"></div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="agendar">
-  <div class="container booking">
-    <div class="reveal">
-      <p class="eyebrow">Agendamento</p>
-      <h2>Reserve seu horário</h2>
-      <p>Escolha o serviço, o barbeiro e o melhor momento. Confirmamos tudo pelo WhatsApp.</p>
-      <a class="btn btn-outline" href="https://wa.me/5511999990000" target="_blank" rel="noopener">Falar no WhatsApp</a>
-    </div>
-    <form id="form" class="form reveal" novalidate>
-      <label>Nome<input type="text" name="nome" required autocomplete="name"></label>
-      <label>Telefone<input type="tel" name="tel" required autocomplete="tel" placeholder="(11) 99999-0000"></label>
-      <label>Serviço
-        <select name="servico" required>
-          <option value="">Selecione</option>
-          <option>Corte Clássico</option><option>Degradê</option><option>Barba Premium</option>
-          <option>Combo Corte + Barba</option><option>Sobrancelha</option><option>Pigmentação</option>
-        </select>
-      </label>
-      <label>Barbeiro
-        <select name="barbeiro" required>
-          <option value="">Selecione</option>
-          <option>Rafael Moreira</option><option>Diego Santos</option><option>Bruno Almeida</option><option>Lucas Ferreira</option>
-        </select>
-      </label>
-      <div class="row">
-        <label>Data<input type="date" name="data" required></label>
-        <label>Horário
-          <select name="hora" required>
-            <option value="">Selecione</option>
-            <option>09:00</option><option>10:00</option><option>11:00</option><option>13:00</option>
-            <option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option>
-          </select>
-        </label>
+      <form class="escolha" id="escolha">
+        <fieldset class="pentes"><legend>Pente do lado</legend><div id="pentes"></div></fieldset>
+        <fieldset class="topos"><legend>Em cima</legend><div id="topos"></div></fieldset>
+        <label class="barba"><input type="checkbox" name="barba"><span>Fazer a barba também</span><b id="maisBarba"></b></label>
+      </form>
+      <div class="fecho">
+        <p aria-live="polite"><strong id="nomeCorte"></strong><span id="valor"></span></p>
+        <a class="botao" href="#horario">Escolher horário</a>
       </div>
-      <button class="btn" type="submit">Confirmar agendamento</button>
-      <p class="form-msg" id="formMsg" role="status"></p>
+    </section>
+
+    <section class="bloco horario" id="horario">
+      <div><h2>Quando você vem?</h2><p id="lembrete"></p></div>
+      <div>
+        <div class="fila dias" id="dias" role="group" aria-label="Dia"></div>
+        <div class="horas" id="horas" role="group" aria-label="Horário"></div>
+        <h3 id="comQuem">Com quem</h3>
+        <div class="fila" id="barbeiros" role="group" aria-labelledby="comQuem"></div>
+        <button class="botao" type="button" id="pedir">Pedir esse horário</button>
+        <p class="miudo">A barbearia confirma pelo WhatsApp se o horário está livre.</p>
+      </div>
+    </section>
+
+    <section class="bloco guia">
+      <div><h2>O que cada número deixa</h2><p>O desenho mostra o comprimento do fio, comparado entre os pentes.</p></div>
+      <ol id="guia"></ol>
+    </section>
+
+    <section class="bloco precos" id="precos">
+      <h2>Preços</h2>
+      <dl id="tabela"></dl>
+    </section>
+  </main>
+  <footer class="rodape">
+    <p class="marca">Black Crown</p>
+    <p>Terça a quinta, das 10h às 20h. Sexta, até as 21h.<br>Sábado, das 9h às 18h.</p>
+    <p>Santo André, SP. O endereço e o mapa entram aqui.</p>
+    <p>Nomes, preços e horários inventados para a demonstração.</p>
+  </footer>
+  <dialog id="janela" aria-labelledby="janelaTitulo">
+    <form method="dialog">
+      <h2 id="janelaTitulo">Sua mensagem</h2>
+      <label for="nome">Seu nome</label>
+      <input id="nome" name="nome" type="text" autocomplete="name" maxlength="60">
+      <p class="erro" id="erro" role="alert"></p>
+      <pre id="texto"></pre>
+      <button class="botao" type="button" id="enviar">Enviar pelo WhatsApp</button>
+      <p class="nota" id="nota" role="status"></p>
+      <button class="fechar" type="submit" formnovalidate>Mudar alguma coisa</button>
     </form>
-  </div>
-</section>
-
-<section class="section dark" id="contato">
-  <div class="container contact">
-    <div class="reveal">
-      <p class="eyebrow">Contato</p>
-      <h2>Venha nos visitar</h2>
-      <ul class="info">
-        <li><strong>Endereço</strong>Rua das Palmeiras, 450 – Jardins, São Paulo/SP</li>
-        <li><strong>Horário</strong>Seg a Sex: 9h às 20h · Sáb: 9h às 18h</li>
-        <li><strong>Telefone</strong>(11) 99999-0000</li>
-        <li><strong>E-mail</strong>contato@blackcrown.example</li>
-      </ul>
-    </div>
-    <div class="map reveal">
-      <iframe title="Mapa" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-46.6700%2C-23.5700%2C-46.6400%2C-23.5500&amp;layer=mapnik"></iframe>
-    </div>
-  </div>
-</section>
-</main>
-
-<footer class="footer">
-  <div class="container foot">
-    <a href="#inicio" class="logo">BLACK<span>CROWN</span></a>
-    <p>© 2026 Black Crown Barbershop. Site fictício para demonstração.</p>
-    <div class="social"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">WhatsApp</a></div>
-  </div>
-</footer>
-
-<div class="lightbox" id="lightbox" aria-hidden="true"><button aria-label="Fechar">&times;</button><img alt=""></div>
-
-<script src="js/main.js"></script>
+  </dialog>
+  <script type="module" src="js/site.js"></script>
 </body>
 </html>
