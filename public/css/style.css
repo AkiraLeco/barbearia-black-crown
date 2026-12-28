@@ -179,3 +179,30 @@ p{color:var(--muted);margin-bottom:14px}
   .hero{padding-bottom:40px;background:linear-gradient(90deg,#0d0d0d 40%,rgba(13,13,13,.1) 80%),url("../img/capa.webp") right 20%/cover #0d0d0d}
   .hero-content{padding-top:80px}
 }
+
+/* Aviso no topo, como nos outros exemplos. O menu gruda no alto quando a página rola. */
+.aviso{margin:0;padding:8px 20px;background:#241e12;color:var(--text);font-size:.875rem;line-height:1.35;text-align:center}
+.header{position:sticky;top:0;margin-bottom:-72px}
+/* Letras e áreas de toque maiores */
+.eyebrow,.stats span,.about-badge,.tag,.demo,.info strong,.form label{font-size:.8125rem}
+.menu a:not(.btn){display:inline-flex;align-items:center;min-height:44px}
+.menu .btn-sm{padding:12px 20px}
+.logo{display:inline-flex;align-items:center;min-height:44px}
+.burger{width:44px;height:44px;margin-right:-6px}
+.burger span{left:6px;width:32px}
+.burger span:nth-child(1){top:12px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:30px}
+.burger.open span:nth-child(1),.burger.open span:nth-child(3){top:21px}
+.dots{gap:0}
+.dots button{position:relative;width:44px;height:44px;border:0;background:none}
+.dots button.on{background:none}
+.dots button::before{content:"";position:absolute;inset:16px;border:1px solid var(--gold);border-radius:50%}
+.dots button.on::before{background:var(--gold)}
+.autor a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+@media (max-width:899px){
+  .menu{position:absolute;inset:72px 0 auto 0;transform:translateY(-12px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility 0s .2s}
+  .menu.open{opacity:1;visibility:visible;transition:opacity .2s,transform .2s}
+}
+@media (max-width:480px){.hero-actions .btn{width:100%;text-align:center}}
+@media (min-width:900px){.foot .autor{justify-self:end}}
+.hero{min-height:calc(100svh - 38px)}
+.foot{align-items:center}
