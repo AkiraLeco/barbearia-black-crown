@@ -74,7 +74,8 @@
   lb.addEventListener('click', closeLb);
   addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
 
-  // Formulário
+  // Formulário. true: confere os campos, mas não envia nada. Para um cliente, troque por false e ligue o servidor.
+  const DEMONSTRACAO = true;
   const form = $('#form'), msg = $('#formMsg');
   const today = new Date().toISOString().split('T')[0];
   form.data.min = today;
@@ -88,6 +89,11 @@
     });
     msg.className = 'form-msg ' + (ok ? 'ok' : 'err');
     if (!ok) { msg.textContent = 'Preencha todos os campos corretamente.'; return; }
+    if (DEMONSTRACAO) {
+      msg.textContent = 'Demonstração: os campos estão certos, mas nada foi enviado. No site de verdade, o pedido chega à barbearia.';
+      form.reset();
+      return;
+    }
     const btn = $('button[type=submit]', form);
     btn.disabled = true;
     try {

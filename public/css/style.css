@@ -45,7 +45,7 @@ p{color:var(--muted);margin-bottom:14px}
 
 /* Hero */
 .hero{min-height:100svh;display:flex;align-items:center;position:relative;
-  background:linear-gradient(90deg,rgba(13,13,13,.92),rgba(13,13,13,.45)),url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1920&q=80') center/cover}
+  background:linear-gradient(0deg,#0d0d0d,rgba(13,13,13,0) 22%),linear-gradient(90deg,rgba(13,13,13,.8) 35%,rgba(13,13,13,0) 72%),linear-gradient(180deg,rgba(13,13,13,.75),rgba(13,13,13,0) 120px),url("../img/capa.webp") right top/cover #0d0d0d}
 .hero-content{padding-top:80px}
 .hero .lead{max-width:520px;font-size:1.1rem;margin:22px 0 32px}
 .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
@@ -164,3 +164,18 @@ p{color:var(--muted);margin-bottom:14px}
 
 /* Em telas baixas, a dica de rolar ficaria em cima dos botões. */
 @media (max-height:640px){.scroll-hint{display:none}}
+
+/* Avisos de demonstração */
+.demo{margin-top:18px;font-size:.8rem;color:var(--muted)}
+.carousel+.demo{text-align:center}
+
+/* No celular e no tablet, a foto fica em cima e o texto embaixo */
+@media (max-width:1023px){
+  .hero{align-items:flex-end;padding-bottom:84px;background:linear-gradient(0deg,#0d0d0d 38%,rgba(13,13,13,.72) 52%,rgba(13,13,13,0) 78%),url("../img/capa.webp") 90% 56px/auto 68svh no-repeat #0d0d0d}
+  .hero-content{padding-top:30svh}
+}
+/* Celular deitado: volta a foto ao lado do texto */
+@media (max-width:1023px) and (max-height:500px){
+  .hero{padding-bottom:40px;background:linear-gradient(90deg,#0d0d0d 40%,rgba(13,13,13,.1) 80%),url("../img/capa.webp") right 20%/cover #0d0d0d}
+  .hero-content{padding-top:80px}
+}

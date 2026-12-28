@@ -2,7 +2,7 @@
 
 Site premium para uma barbearia fictícia, feito com Node.js e Express. Visual moderno em preto e dourado, responsivo para PC e celular, com agendamento online que grava os pedidos em arquivo.
 
-> Todos os dados (nomes, preços, telefones, endereço) são fictícios. As imagens vêm do [Unsplash](https://unsplash.com).
+> Todos os dados (nomes, preços, telefones, endereço) são fictícios. As fotos foram feitas com IA.
 
 ## Funcionalidades
 
